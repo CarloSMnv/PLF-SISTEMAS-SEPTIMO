@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<title>Control de Inventario FEFO</title>
+<link href='https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap' rel='stylesheet'>
+<style>
+  * { box-sizing: border-box; font-family: 'Quicksand', sans-serif; }
+  body { margin: 0; background: linear-gradient(135deg, #ffe4ee 0%, #f3e8ff 100%); color: #4a3b47; min-height: 100vh; padding: 32px; }
+  .card { max-width: 960px; margin: 0 auto; background: #ffffff; border-radius: 24px; padding: 28px; box-shadow: 0 10px 25px rgba(255, 107, 157, 0.15); border: 1.5px solid #fce7f3; }
+  h2 { margin-top: 0; font-size: 1.3rem; color: #d9467a; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  th { text-align: left; padding: 12px; color: #8e7a89; font-size: 0.85rem; text-transform: uppercase; border-bottom: 2px solid #fce7f3; }
+  td { padding: 14px 12px; border-bottom: 1px solid #fdf2f8; font-size: 0.95rem; }
+  tr:hover td { background: #fff9fb; }
+  .lote-badge { background: #f3e8ff; color: #7e22ce; padding: 4px 10px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; }
+  .badge { padding: 6px 12px; border-radius: 99px; font-size: 0.82rem; font-weight: 700; display: inline-block; }
+  .badge-ok { background: #dcfce7; color: #15803d; }
+  .badge-warn { background: #fef3c7; color: #b45309; }
+  .badge-danger { background: #fee2e2; color: #b91c1c; }
+  .empty { text-align: center; color: #8e7a89; padding: 20px; }
+</style>
+</head>
+<body>
+  <div class='card'>
+    <h2>Inventario Priorizado para Dispensacion (Metodo FEFO)</h2>
+    <table>
+      <thead><tr><th>Lote</th><th>Medicamento</th><th>Stock</th><th>Caducidad</th><th>Estado</th></tr></thead>
+      <tbody><tr><td><span class='lote-badge'>LOT-132</span></td><td><strong>Loratadina 10mg</strong></td><td>5 cajas</td><td>01/12/26</td><td><span class='badge badge-warn'>Vence en 0 dias</span></td></tr><tr><td><span class='lote-badge'>LOT-102</span></td><td><strong>Amoxicilina 500mg</strong></td><td>12 cajas</td><td>18/12/26</td><td><span class='badge badge-warn'>Vence en 17 dias</span></td></tr><tr><td><span class='lote-badge'>LOT-105</span></td><td><strong>Losartan 50mg</strong></td><td>50 cajas</td><td>01/02/27</td><td><span class='badge badge-ok'>Vigente (65 dias)</span></td></tr><tr><td><span class='lote-badge'>LOT-101</span></td><td><strong>Paracetamol 500mg</strong></td><td>25 cajas</td><td>15/05/27</td><td><span class='badge badge-ok'>Vigente (169 dias)</span></td></tr><tr><td><span class='lote-badge'>LOT-178</span></td><td><strong>Parcetamol 700mg</strong></td><td>5 cajas</td><td>15/03/29</td><td><span class='badge badge-ok'>Vigente (839 dias)</span></td></tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

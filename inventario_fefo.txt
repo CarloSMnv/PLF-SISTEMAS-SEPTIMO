@@ -1,0 +1,9 @@
+LOT-132|Loratadina 10mg|5|01/12/26
+LOT-178|Parcetamol 700mg|5|15/03/29
+LOT-123|Amoxicilina 500mg|15|23/11/26
+LOT-101|Paracetamol 500mg|25|15/05/27
+LOT-102|Amoxicilina 500mg|12|18/12/26
+LOT-103|Paracetamol 500mg|0|10/12/26
+LOT-104|Metformina 850mg|30|20/11/26
+LOT-105|Losartan 50mg|50|01/02/27
+LOT-106|Amoxicilina 500mg|18|30/10/26
